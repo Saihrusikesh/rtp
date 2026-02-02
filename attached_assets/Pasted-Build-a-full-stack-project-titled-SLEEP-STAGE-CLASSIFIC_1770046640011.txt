@@ -1,0 +1,95 @@
+Build a full-stack project titled:
+
+“SLEEP STAGE CLASSIFICATION USING POLYSOMNOGRAPHIC DATA”
+
+Goal:
+Create a web application that allows users to upload polysomnographic sleep data (EEG, EOG, EMG signals) and classify sleep stages using a trained machine learning model.
+
+Tech Stack Requirements:
+
+Frontend:
+- React (with Vite or Next.js)
+- Tailwind CSS for styling
+- Chart.js or Recharts for signal visualization
+- Responsive UI dashboard
+
+Backend:
+- Python FastAPI (preferred) or Flask
+- REST API architecture
+- ML model integration
+- Signal preprocessing pipeline
+
+Machine Learning:
+- Python (PyTorch or TensorFlow)
+- CNN + LSTM model for time-series classification
+- Sleep stage labels: Wake, N1, N2, N3, REM
+- Preprocessing: filtering, normalization, segmentation into epochs
+- Dataset format: EDF or CSV simulated signals
+- Model loading from saved weights (.pt or .h5)
+
+Database:
+- PostgreSQL or MongoDB
+- Store uploaded files, predictions, and user history
+
+Features to Implement:
+
+Frontend Features:
+1. Login/Register page
+2. Dashboard
+3. Upload sleep signal file
+4. Visualization of EEG/EOG/EMG signals
+5. Run classification button
+6. Sleep stage timeline output
+7. Accuracy/confidence chart
+8. User prediction history
+
+Backend Features:
+1. File upload endpoint
+2. Signal preprocessing module
+3. Model inference endpoint
+4. Prediction storage
+5. User authentication (JWT)
+6. Error handling
+
+Machine Learning Module:
+1. Preprocess raw signals
+2. Segment into 30-second epochs
+3. Extract features
+4. Load trained deep learning model
+5. Predict sleep stages
+6. Return classification probabilities
+
+UI Design:
+- Medical dashboard style
+- Dark theme option
+- Clean waveform charts
+- Sleep stage colored timeline
+- Progress bar during prediction
+
+Project Structure:
+- frontend/
+- backend/
+- ml_model/
+- database/
+- docs/
+
+Also include:
+- README with setup instructions
+- API documentation
+- Requirements.txt
+- Environment variables example
+- Docker support (optional)
+
+Deployment:
+- Backend deployable on Render/Heroku
+- Frontend deployable on Vercel
+- Instructions included
+
+Extras (Bonus):
+- Real-time signal simulation
+- Downloadable sleep report (PDF)
+- Model performance metrics
+- Admin analytics panel
+
+Output:
+Generate complete codebase with comments and explanations.
